@@ -50,3 +50,20 @@ button:disabled{cursor:not-allowed;opacity:.68;box-shadow:none}
 .grid > *{min-width:0}.four{grid-template-columns:repeat(4,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:800px){.four,.three{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.four,.three{grid-template-columns:minmax(0,1fr)}}
+/* Demo formları ve bahçe */
+.extension{padding-top:0}.extension .section:first-child{margin-top:0}.garden{background:#f0f8ee;border-color:#cce7ce}.garden-art{font-size:clamp(25px,5vw,42px);letter-spacing:8px;overflow-wrap:anywhere}.form-panel summary{cursor:pointer;font-weight:800;color:#4f3da8}.form-panel form,form[data-form]{display:grid;gap:12px;margin-top:16px}label{display:grid;gap:6px;font-weight:700;color:#34315b}input,textarea,select{width:100%;max-width:100%;font:inherit;color:#272451;background:white;border:1px solid #a9a4c3;border-radius:10px;padding:11px}input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #f0a700;outline-offset:3px}textarea{resize:vertical}.form-panel .actions{margin-top:4px}.form-status{min-height:1.5em;color:#69482a}a.secondary{text-decoration:none}.extension .card,.extension li{overflow-wrap:anywhere}@media(max-width:480px){.garden-art{letter-spacing:3px}.form-panel{padding:18px}}
+
+/* Mevcut alanları tamamlayan yerel görseller. */
+.hero-welcome{flex-direction:column;gap:12px;justify-content:center}
+.hero-welcome:before{display:none}
+.hero-welcome .welcome-image{width:100%;height:auto;max-height:300px;object-fit:contain;object-position:center;border-radius:20px;box-shadow:0 12px 30px #2923501a;transform:none}
+.hero-welcome .welcome-orbit{width:auto;height:auto;border:0;transform:none;flex-direction:row;gap:7px}
+.hero-welcome .welcome-orbit span{font-size:20px}.hero-welcome .welcome-orbit strong{font-size:17px;line-height:1.2}.hero-welcome .welcome-orbit strong br{display:none}.hero-welcome .welcome-orbit small{font-size:13px;margin:0}
+.world-image,.section-image,.surprise-image{display:block;max-width:100%;height:auto;border-radius:14px}
+.world-image{width:100%;margin-bottom:16px}
+.section-image{width:100%;margin:16px 0}
+.lesson-image{max-width:480px;margin:18px auto}
+.career-image{max-width:420px;margin:16px auto}
+.growth-image{max-width:640px}
+.surprise-image{width:130px;margin:12px 0}
+@media(max-width:800px){.hero-welcome{height:auto;min-height:0;padding:20px 28px 28px}.hero-welcome .welcome-image{max-height:none}.hero-welcome .welcome-orbit{flex-wrap:wrap}.world-image{margin-bottom:12px}}
